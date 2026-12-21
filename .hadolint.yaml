@@ -2,3 +2,4 @@ ignored:
     - DL3018 # Pin versions in apk add - See: https://github.com/hadolint/hadolint/wiki/DL3018
     - SC2086 # For now I had troubles to do a proper quoting for PHPIZE_DEPS - See: https://github.com/koalaman/shellcheck/wiki/SC2086
     - DL3017 # For upgrading CVEs we need to use upgrade
+    - DL3068 # Pin versions in pecl - We want the newest extension release that supports the PHP version - See: https://github.com/hadolint/hadolint/wiki/DL3068
